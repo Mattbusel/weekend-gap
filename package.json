@@ -1,0 +1,12 @@
+{
+ "name": "weekend-gap",
+ "version": "0.1.0",
+ "description": "What 24/7 tokenized stocks (xStocks) on Solana say about Monday's opening gap: live premiums and a weekend-by-weekend backtest from Coingecko onchain data.",
+ "type": "module",
+ "bin": {"weekend-gap": "bin/weekend-gap.js"},
+ "scripts": {"test": "node --test test/*.test.js", "build": "node bin/weekend-gap.js build"},
+ "engines": {"node": ">=20"},
+ "license": "MIT",
+ "author": "Tensorust LLC",
+ "dependencies": {}
+}
