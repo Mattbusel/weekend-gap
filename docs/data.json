@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T03:27:56.319Z",
+ "generated_at": "2026-12-09T00:37:41.796Z",
  "source": "Coingecko API (onchain Solana pools, xStocks category) + Yahoo Finance chart API (regular sessions) + Solana RPC (mint accounts)",
  "method": "implied gap = token close of the last hourly candle ending >= 30 min before the next regular open / previous regular close - 1; actual gap = next regular open / previous regular close - 1",
  "assets": [
@@ -8,17 +8,17 @@
    "symbol": "NVDAX",
    "name": "NVIDIA xStock",
    "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
-   "cg_price": 132.75,
-   "market_cap": 121045559,
-   "volume_24h": 11825710,
+   "cg_price": 130.6,
+   "market_cap": 121974261,
+   "volume_24h": 9245399,
    "ticker": "NVDA",
    "pool": {
     "address": "49iMatQtoyabsYAQc8GafVq6aeBFVDxSRH44oiatyyw6",
     "name": "NVDAx / USDC",
     "dex": "raydium-clmm",
-    "reserve_usd": 2283356.1536,
-    "price_usd": 132.6426999535,
-    "volume_24h": 2478067.21805639
+    "reserve_usd": 2339625.3005,
+    "price_usd": 129.9270713236,
+    "volume_24h": 3217819.91738315
    },
    "mint_account": {
     "program": "spl-token-2022",
@@ -36,16 +36,16 @@
     ],
     "permanent_delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
     "pausable": true,
-    "supply": 559611.86516819
+    "supply": 559611.64734971
    },
    "live": {
-    "token_price": 132.64269995351881,
-    "token_candle_utc": "2026-12-08T03:00Z",
-    "reference_close": 130.8699951171875,
-    "reference_session": "2026-12-07",
-    "premium_pct": 1.3545540631708208,
-    "cg_aggregate_price": 132.75,
-    "solana_vs_aggregate_pct": -0.08082866026365432
+    "token_price": 129.92707132359422,
+    "token_candle_utc": "2026-12-09T00:00Z",
+    "reference_close": 129.86000061035156,
+    "reference_session": "2026-12-08",
+    "premium_pct": 0.05164847753535984,
+    "cg_aggregate_price": 130.6,
+    "solana_vs_aggregate_pct": -0.5152593234303282
    },
    "weekends": [
     {
@@ -333,21 +333,21 @@
    "tracking_ok": true
   },
   {
-   "id": "strategy-pp-variable-xstock",
-   "symbol": "STRCX",
-   "name": "Strategy PP Variable xStock",
-   "mint": "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH",
-   "cg_price": 91.49,
-   "market_cap": 97758392,
-   "volume_24h": 210365,
-   "ticker": "STRC",
+   "id": "circle-xstock",
+   "symbol": "CRCLX",
+   "name": "Circle xStock",
+   "mint": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1",
+   "cg_price": 46.42,
+   "market_cap": 100718278,
+   "volume_24h": 6210443,
+   "ticker": "CRCL",
    "pool": {
-    "address": "DU9dgBU6Yh2JjsYcjtRY21G14dhQxn6Xm5PT949Sa4tA",
-    "name": "STRCx / USDC",
+    "address": "GYqHjuDzTiw7i52Xv1qohDE6eJr6eSZpsrBVikGZyaFV",
+    "name": "CRCLx / USDC",
     "dex": "raydium-clmm",
-    "reserve_usd": 224031.89,
-    "price_usd": 101.2388406979,
-    "volume_24h": 188184.927428543
+    "reserve_usd": 2423117.4733,
+    "price_usd": 46.5772608071,
+    "volume_24h": 1882407.4274441
    },
    "mint_account": {
     "program": "spl-token-2022",
@@ -365,16 +365,345 @@
     ],
     "permanent_delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
     "pausable": true,
-    "supply": 469919.14805502
+    "supply": 1156913.44300567
    },
    "live": {
-    "token_price": 101.23884069787377,
-    "token_candle_utc": "2026-12-08T03:00Z",
-    "reference_close": 90.54000091552734,
-    "reference_session": "2026-12-07",
-    "premium_pct": 11.816699441309165,
-    "cg_aggregate_price": 91.49,
-    "solana_vs_aggregate_pct": 10.655635258388907
+    "token_price": 46.57726080710892,
+    "token_candle_utc": "2026-12-09T00:00Z",
+    "reference_close": 46.41999816894531,
+    "reference_session": "2026-12-08",
+    "premium_pct": 0.3387820860984325,
+    "cg_aggregate_price": 46.42,
+    "solana_vs_aggregate_pct": 0.3387781281775082
+   },
+   "weekends": [
+    {
+     "friday_session": "2026-08-07",
+     "next_session": "2026-08-10",
+     "prev_close": 66.66999816894531,
+     "token_pre_open": 67.0692214543491,
+     "token_candle_utc": "2026-08-10T12:00Z",
+     "next_open": 67.1500015258789,
+     "implied_gap_pct": 0.5988050043021387,
+     "actual_gap_pct": 0.7199690567220918,
+     "error_pct": -0.1211640524199531,
+     "night_price": 66.97883990148951,
+     "night_candle_utc": "2026-08-09T23:00Z",
+     "implied_gap_night_pct": 0.46323944956707663,
+     "error_night_pct": -0.25672960715501514
+    },
+    {
+     "friday_session": "2026-08-14",
+     "next_session": "2026-08-17",
+     "prev_close": 71.5999984741211,
+     "token_pre_open": 71.49377207854113,
+     "token_candle_utc": "2026-08-17T12:00Z",
+     "next_open": 71.20500183105469,
+     "implied_gap_pct": -0.14836089084325765,
+     "actual_gap_pct": -0.5516713009556473,
+     "error_pct": 0.40331041011238966,
+     "night_price": 71.52532880776344,
+     "night_candle_utc": "2026-08-16T23:00Z",
+     "implied_gap_night_pct": -0.10428724573875447,
+     "error_night_pct": 0.44738405521689284
+    },
+    {
+     "friday_session": "2026-08-21",
+     "next_session": "2026-08-24",
+     "prev_close": 87.9800033569336,
+     "token_pre_open": 90.00222851415126,
+     "token_candle_utc": "2026-08-24T12:00Z",
+     "next_open": 89.93000030517578,
+     "implied_gap_pct": 2.298505433119291,
+     "actual_gap_pct": 2.2164092678322422,
+     "error_pct": 0.08209616528704888,
+     "night_price": 89.08887671373176,
+     "night_candle_utc": "2026-08-23T23:00Z",
+     "implied_gap_night_pct": 1.2603697595912733,
+     "error_night_pct": -0.956039508240969
+    },
+    {
+     "friday_session": "2026-08-28",
+     "next_session": "2026-08-31",
+     "prev_close": 87.13999938964844,
+     "token_pre_open": 87.1260262448601,
+     "token_candle_utc": "2026-08-31T12:00Z",
+     "next_open": 87.04000091552734,
+     "implied_gap_pct": -0.016035282173754162,
+     "actual_gap_pct": -0.11475611065125957,
+     "error_pct": 0.0987208284775054,
+     "night_price": 87.71656054095786,
+     "night_candle_utc": "2026-08-30T23:00Z",
+     "implied_gap_night_pct": 0.6616492487351522,
+     "error_night_pct": 0.7764053593864118
+    },
+    {
+     "friday_session": "2026-09-04",
+     "next_session": "2026-09-08",
+     "prev_close": 102.05000305175781,
+     "token_pre_open": 100.35506328420404,
+     "token_candle_utc": "2026-09-08T12:00Z",
+     "next_open": 100.6500015258789,
+     "implied_gap_pct": -1.6608914423002386,
+     "actual_gap_pct": -1.3718779853135854,
+     "error_pct": -0.28901345698665315,
+     "night_price": 102.36419977606212,
+     "night_candle_utc": "2026-09-07T23:00Z",
+     "implied_gap_night_pct": 0.30788507095385054,
+     "error_night_pct": 1.679763056267436
+    },
+    {
+     "friday_session": "2026-09-11",
+     "next_session": "2026-09-14",
+     "prev_close": 90.5999984741211,
+     "token_pre_open": 91.75855018724013,
+     "token_candle_utc": "2026-09-14T12:00Z",
+     "next_open": 92.1050033569336,
+     "implied_gap_pct": 1.2787546717784704,
+     "actual_gap_pct": 1.6611533202645523,
+     "error_pct": -0.38239864848608196,
+     "night_price": 90.01267223321722,
+     "night_candle_utc": "2026-09-13T23:00Z",
+     "implied_gap_night_pct": -0.6482629699730569,
+     "error_night_pct": -2.309416290237609
+    },
+    {
+     "friday_session": "2026-09-18",
+     "next_session": "2026-09-21",
+     "prev_close": 91.77999877929688,
+     "token_pre_open": 97.64467057425337,
+     "token_candle_utc": "2026-09-21T12:00Z",
+     "next_open": 98.08999633789062,
+     "implied_gap_pct": 6.389923592240665,
+     "actual_gap_pct": 6.875133626627505,
+     "error_pct": -0.4852100343868404,
+     "night_price": 91.8500635984314,
+     "night_candle_utc": "2026-09-20T23:00Z",
+     "implied_gap_night_pct": 0.07633996520637343,
+     "error_night_pct": -6.798793661421132
+    },
+    {
+     "friday_session": "2026-09-25",
+     "next_session": "2026-09-28",
+     "prev_close": 89,
+     "token_pre_open": 87.36897757919527,
+     "token_candle_utc": "2026-09-28T12:00Z",
+     "next_open": 86.99500274658203,
+     "implied_gap_pct": -1.8326094615783384,
+     "actual_gap_pct": -2.2528059027168146,
+     "error_pct": 0.4201964411384762,
+     "night_price": 88.8195736795564,
+     "night_candle_utc": "2026-09-27T23:00Z",
+     "implied_gap_night_pct": -0.2027262027456178,
+     "error_night_pct": 2.0500796999711968
+    },
+    {
+     "friday_session": "2026-10-02",
+     "next_session": "2026-10-05",
+     "prev_close": 81.25,
+     "token_pre_open": 83.00531701227685,
+     "token_candle_utc": "2026-10-05T12:00Z",
+     "next_open": 83.17500305175781,
+     "implied_gap_pct": 2.160390168956128,
+     "actual_gap_pct": 2.3692345252403824,
+     "error_pct": -0.20884435628425457,
+     "night_price": 84.2342182764916,
+     "night_candle_utc": "2026-10-04T23:00Z",
+     "implied_gap_night_pct": 3.6728840326050394,
+     "error_night_pct": 1.303649507364657
+    },
+    {
+     "friday_session": "2026-10-09",
+     "next_session": "2026-10-12",
+     "prev_close": 84.51000213623047,
+     "token_pre_open": 85.06041482222285,
+     "token_candle_utc": "2026-10-12T12:00Z",
+     "next_open": 83.51000213623047,
+     "implied_gap_pct": 0.6512988664999941,
+     "actual_gap_pct": -1.183291888205129,
+     "error_pct": 1.8345907547051232,
+     "night_price": 86.29316266720564,
+     "night_candle_utc": "2026-10-11T23:00Z",
+     "implied_gap_night_pct": 2.1099993916704696,
+     "error_night_pct": 3.2932912798755987
+    },
+    {
+     "friday_session": "2026-10-16",
+     "next_session": "2026-10-19",
+     "prev_close": 82.22000122070312,
+     "token_pre_open": 83.96765000403246,
+     "token_candle_utc": "2026-10-19T12:00Z",
+     "next_open": 84.72000122070312,
+     "implied_gap_pct": 2.1255762069841477,
+     "actual_gap_pct": 3.0406226743894704,
+     "error_pct": -0.9150464674053227,
+     "night_price": 83.58525388730422,
+     "night_candle_utc": "2026-10-18T23:00Z",
+     "implied_gap_night_pct": 1.6604872857352015,
+     "error_night_pct": -1.3801353886542689
+    },
+    {
+     "friday_session": "2026-10-23",
+     "next_session": "2026-10-26",
+     "prev_close": 85.91000366210938,
+     "token_pre_open": 83.0721456250195,
+     "token_candle_utc": "2026-10-26T12:00Z",
+     "next_open": 82.36000061035156,
+     "implied_gap_pct": -3.303291719380419,
+     "actual_gap_pct": -4.132234781085852,
+     "error_pct": 0.8289430617054339,
+     "night_price": 84.59363715755455,
+     "night_candle_utc": "2026-10-25T23:00Z",
+     "implied_gap_night_pct": -1.5322621911788015,
+     "error_night_pct": 2.5999725899070514
+    },
+    {
+     "friday_session": "2026-10-30",
+     "next_session": "2026-11-02",
+     "prev_close": 72.54000091552734,
+     "token_pre_open": 73.02499760818726,
+     "token_candle_utc": "2026-11-02T13:00Z",
+     "next_open": 71.95999908447266,
+     "implied_gap_pct": 0.6685920685673752,
+     "actual_gap_pct": -0.7995613781837441,
+     "error_pct": 1.4681534467511193,
+     "night_price": 73.69401558867824,
+     "night_candle_utc": "2026-11-01T23:00Z",
+     "implied_gap_night_pct": 1.5908666371465152,
+     "error_night_pct": 2.3904280153302593
+    },
+    {
+     "friday_session": "2026-11-06",
+     "next_session": "2026-11-09",
+     "prev_close": 67.87999725341797,
+     "token_pre_open": 66.16450192910426,
+     "token_candle_utc": "2026-11-09T13:00Z",
+     "next_open": 65.9800033569336,
+     "implied_gap_pct": -2.5272471917009764,
+     "actual_gap_pct": -2.7990482813237016,
+     "error_pct": 0.2718010896227252,
+     "night_price": 66.15723092254746,
+     "night_candle_utc": "2026-11-08T23:00Z",
+     "implied_gap_night_pct": -2.5379587515875546,
+     "error_night_pct": 0.2610895297361471
+    },
+    {
+     "friday_session": "2026-11-13",
+     "next_session": "2026-11-16",
+     "prev_close": 62.20000076293945,
+     "token_pre_open": 57.40426226640891,
+     "token_candle_utc": "2026-11-16T13:00Z",
+     "next_open": 57.66999816894531,
+     "implied_gap_pct": -7.710190414319074,
+     "actual_gap_pct": -7.282962280433358,
+     "error_pct": -0.42722813388571534,
+     "night_price": 58.16490407093837,
+     "night_candle_utc": "2026-11-15T23:00Z",
+     "implied_gap_night_pct": -6.487293637471003,
+     "error_night_pct": 0.795668642962355
+    },
+    {
+     "friday_session": "2026-11-20",
+     "next_session": "2026-11-23",
+     "prev_close": 47.5099983215332,
+     "token_pre_open": 53.24753522316381,
+     "token_candle_utc": "2026-11-23T13:00Z",
+     "next_open": 54.720001220703125,
+     "implied_gap_pct": 12.076483065313326,
+     "actual_gap_pct": 15.175759111534415,
+     "error_pct": -3.099276046221089,
+     "night_price": 50.45059660155631,
+     "night_candle_utc": "2026-11-22T23:00Z",
+     "implied_gap_night_pct": 6.189430401832552,
+     "error_night_pct": -8.986328709701862
+    },
+    {
+     "friday_session": "2026-11-27",
+     "next_session": "2026-11-30",
+     "prev_close": 49.290000915527344,
+     "token_pre_open": 48.95768508167854,
+     "token_candle_utc": "2026-11-30T13:00Z",
+     "next_open": 48.34000015258789,
+     "implied_gap_pct": -0.674205371629677,
+     "actual_gap_pct": -1.9273701466704263,
+     "error_pct": 1.2531647750407493,
+     "night_price": 50.127173365061424,
+     "night_candle_utc": "2026-11-29T23:00Z",
+     "implied_gap_night_pct": 1.6984630431815528,
+     "error_night_pct": 3.625833189851979
+    },
+    {
+     "friday_session": "2026-12-04",
+     "next_session": "2026-12-07",
+     "prev_close": 44.70000076293945,
+     "token_pre_open": 44.67014181869964,
+     "token_candle_utc": "2026-12-07T13:00Z",
+     "next_open": 44.61000061035156,
+     "implied_gap_pct": -0.06679853183485518,
+     "actual_gap_pct": -0.2013426198026136,
+     "error_pct": 0.1345440879677584,
+     "night_price": 44.207901141994114,
+     "night_candle_utc": "2026-12-06T23:00Z",
+     "implied_gap_night_pct": -1.1008939877990676,
+     "error_night_pct": -0.899551367996454
+    }
+   ],
+   "stats": {
+    "n": 18,
+    "direction_n": 18,
+    "direction_hit_pct": 88.88888888888889,
+    "mae_pct": 0.7068723476046801,
+    "mae_naive_pct": 3.0375113476640445,
+    "error_reduction_pct": 76.72856932211,
+    "correlation": 0.9833392436349515
+   },
+   "hours_loaded": 2998,
+   "median_abs_error_pct": 0.40331041011238966,
+   "tracking_ok": true
+  },
+  {
+   "id": "strategy-pp-variable-xstock",
+   "symbol": "STRCX",
+   "name": "Strategy PP Variable xStock",
+   "mint": "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH",
+   "cg_price": 90.44,
+   "market_cap": 95385172,
+   "volume_24h": 67628,
+   "ticker": "STRC",
+   "pool": {
+    "address": "DU9dgBU6Yh2JjsYcjtRY21G14dhQxn6Xm5PT949Sa4tA",
+    "name": "STRCx / USDC",
+    "dex": "raydium-clmm",
+    "reserve_usd": 215129.1581,
+    "price_usd": 99.9978610153,
+    "volume_24h": 64711.6450102496
+   },
+   "mint_account": {
+    "program": "spl-token-2022",
+    "mint_authority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj",
+    "freeze_authority": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
+    "extensions": [
+     "confidentialTransferMint",
+     "defaultAccountState",
+     "metadataPointer",
+     "pausableConfig",
+     "permanentDelegate",
+     "scaledUiAmountConfig",
+     "tokenMetadata",
+     "transferHook"
+    ],
+    "permanent_delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+    "pausable": true,
+    "supply": 469919.14805501
+   },
+   "live": {
+    "token_price": 99.9978610152508,
+    "token_candle_utc": "2026-12-09T00:00Z",
+    "reference_close": 89.79000091552734,
+    "reference_session": "2026-12-08",
+    "premium_pct": 11.368593379709191,
+    "cg_aggregate_price": 90.44,
+    "solana_vs_aggregate_pct": 10.568178920057502
    },
    "weekends": [
     {
@@ -677,350 +1006,21 @@
    "tracking_ok": false
   },
   {
-   "id": "circle-xstock",
-   "symbol": "CRCLX",
-   "name": "Circle xStock",
-   "mint": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1",
-   "cg_price": 45.32,
-   "market_cap": 96459077,
-   "volume_24h": 11848596,
-   "ticker": "CRCL",
-   "pool": {
-    "address": "GYqHjuDzTiw7i52Xv1qohDE6eJr6eSZpsrBVikGZyaFV",
-    "name": "CRCLx / USDC",
-    "dex": "raydium-clmm",
-    "reserve_usd": 2212751.5895,
-    "price_usd": 45.4090923252,
-    "volume_24h": 3216489.07340622
-   },
-   "mint_account": {
-    "program": "spl-token-2022",
-    "mint_authority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj",
-    "freeze_authority": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
-    "extensions": [
-     "confidentialTransferMint",
-     "defaultAccountState",
-     "metadataPointer",
-     "pausableConfig",
-     "permanentDelegate",
-     "scaledUiAmountConfig",
-     "tokenMetadata",
-     "transferHook"
-    ],
-    "permanent_delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
-    "pausable": true,
-    "supply": 1113378.39875595
-   },
-   "live": {
-    "token_price": 45.409092325155676,
-    "token_candle_utc": "2026-12-08T03:00Z",
-    "reference_close": 45.56999969482422,
-    "reference_session": "2026-12-07",
-    "premium_pct": -0.3530993433094487,
-    "cg_aggregate_price": 45.32,
-    "solana_vs_aggregate_pct": 0.19658500706090098
-   },
-   "weekends": [
-    {
-     "friday_session": "2026-08-07",
-     "next_session": "2026-08-10",
-     "prev_close": 66.66999816894531,
-     "token_pre_open": 67.0692214543491,
-     "token_candle_utc": "2026-08-10T12:00Z",
-     "next_open": 67.1500015258789,
-     "implied_gap_pct": 0.5988050043021387,
-     "actual_gap_pct": 0.7199690567220918,
-     "error_pct": -0.1211640524199531,
-     "night_price": 66.97883990148951,
-     "night_candle_utc": "2026-08-09T23:00Z",
-     "implied_gap_night_pct": 0.46323944956707663,
-     "error_night_pct": -0.25672960715501514
-    },
-    {
-     "friday_session": "2026-08-14",
-     "next_session": "2026-08-17",
-     "prev_close": 71.5999984741211,
-     "token_pre_open": 71.49377207854113,
-     "token_candle_utc": "2026-08-17T12:00Z",
-     "next_open": 71.20500183105469,
-     "implied_gap_pct": -0.14836089084325765,
-     "actual_gap_pct": -0.5516713009556473,
-     "error_pct": 0.40331041011238966,
-     "night_price": 71.52532880776344,
-     "night_candle_utc": "2026-08-16T23:00Z",
-     "implied_gap_night_pct": -0.10428724573875447,
-     "error_night_pct": 0.44738405521689284
-    },
-    {
-     "friday_session": "2026-08-21",
-     "next_session": "2026-08-24",
-     "prev_close": 87.9800033569336,
-     "token_pre_open": 90.00222851415126,
-     "token_candle_utc": "2026-08-24T12:00Z",
-     "next_open": 89.93000030517578,
-     "implied_gap_pct": 2.298505433119291,
-     "actual_gap_pct": 2.2164092678322422,
-     "error_pct": 0.08209616528704888,
-     "night_price": 89.08887671373176,
-     "night_candle_utc": "2026-08-23T23:00Z",
-     "implied_gap_night_pct": 1.2603697595912733,
-     "error_night_pct": -0.956039508240969
-    },
-    {
-     "friday_session": "2026-08-28",
-     "next_session": "2026-08-31",
-     "prev_close": 87.13999938964844,
-     "token_pre_open": 87.1260262448601,
-     "token_candle_utc": "2026-08-31T12:00Z",
-     "next_open": 87.04000091552734,
-     "implied_gap_pct": -0.016035282173754162,
-     "actual_gap_pct": -0.11475611065125957,
-     "error_pct": 0.0987208284775054,
-     "night_price": 87.71656054095786,
-     "night_candle_utc": "2026-08-30T23:00Z",
-     "implied_gap_night_pct": 0.6616492487351522,
-     "error_night_pct": 0.7764053593864118
-    },
-    {
-     "friday_session": "2026-09-04",
-     "next_session": "2026-09-08",
-     "prev_close": 102.05000305175781,
-     "token_pre_open": 100.35506328420404,
-     "token_candle_utc": "2026-09-08T12:00Z",
-     "next_open": 100.6500015258789,
-     "implied_gap_pct": -1.6608914423002386,
-     "actual_gap_pct": -1.3718779853135854,
-     "error_pct": -0.28901345698665315,
-     "night_price": 102.36419977606212,
-     "night_candle_utc": "2026-09-07T23:00Z",
-     "implied_gap_night_pct": 0.30788507095385054,
-     "error_night_pct": 1.679763056267436
-    },
-    {
-     "friday_session": "2026-09-11",
-     "next_session": "2026-09-14",
-     "prev_close": 90.5999984741211,
-     "token_pre_open": 91.75855018724013,
-     "token_candle_utc": "2026-09-14T12:00Z",
-     "next_open": 92.1050033569336,
-     "implied_gap_pct": 1.2787546717784704,
-     "actual_gap_pct": 1.6611533202645523,
-     "error_pct": -0.38239864848608196,
-     "night_price": 90.01267223321722,
-     "night_candle_utc": "2026-09-13T23:00Z",
-     "implied_gap_night_pct": -0.6482629699730569,
-     "error_night_pct": -2.309416290237609
-    },
-    {
-     "friday_session": "2026-09-18",
-     "next_session": "2026-09-21",
-     "prev_close": 91.77999877929688,
-     "token_pre_open": 97.64467057425337,
-     "token_candle_utc": "2026-09-21T12:00Z",
-     "next_open": 98.08999633789062,
-     "implied_gap_pct": 6.389923592240665,
-     "actual_gap_pct": 6.875133626627505,
-     "error_pct": -0.4852100343868404,
-     "night_price": 91.8500635984314,
-     "night_candle_utc": "2026-09-20T23:00Z",
-     "implied_gap_night_pct": 0.07633996520637343,
-     "error_night_pct": -6.798793661421132
-    },
-    {
-     "friday_session": "2026-09-25",
-     "next_session": "2026-09-28",
-     "prev_close": 89,
-     "token_pre_open": 87.36897757919527,
-     "token_candle_utc": "2026-09-28T12:00Z",
-     "next_open": 86.99500274658203,
-     "implied_gap_pct": -1.8326094615783384,
-     "actual_gap_pct": -2.2528059027168146,
-     "error_pct": 0.4201964411384762,
-     "night_price": 88.8195736795564,
-     "night_candle_utc": "2026-09-27T23:00Z",
-     "implied_gap_night_pct": -0.2027262027456178,
-     "error_night_pct": 2.0500796999711968
-    },
-    {
-     "friday_session": "2026-10-02",
-     "next_session": "2026-10-05",
-     "prev_close": 81.25,
-     "token_pre_open": 83.00531701227685,
-     "token_candle_utc": "2026-10-05T12:00Z",
-     "next_open": 83.17500305175781,
-     "implied_gap_pct": 2.160390168956128,
-     "actual_gap_pct": 2.3692345252403824,
-     "error_pct": -0.20884435628425457,
-     "night_price": 84.2342182764916,
-     "night_candle_utc": "2026-10-04T23:00Z",
-     "implied_gap_night_pct": 3.6728840326050394,
-     "error_night_pct": 1.303649507364657
-    },
-    {
-     "friday_session": "2026-10-09",
-     "next_session": "2026-10-12",
-     "prev_close": 84.51000213623047,
-     "token_pre_open": 85.06041482222285,
-     "token_candle_utc": "2026-10-12T12:00Z",
-     "next_open": 83.51000213623047,
-     "implied_gap_pct": 0.6512988664999941,
-     "actual_gap_pct": -1.183291888205129,
-     "error_pct": 1.8345907547051232,
-     "night_price": 86.29316266720564,
-     "night_candle_utc": "2026-10-11T23:00Z",
-     "implied_gap_night_pct": 2.1099993916704696,
-     "error_night_pct": 3.2932912798755987
-    },
-    {
-     "friday_session": "2026-10-16",
-     "next_session": "2026-10-19",
-     "prev_close": 82.22000122070312,
-     "token_pre_open": 83.96765000403246,
-     "token_candle_utc": "2026-10-19T12:00Z",
-     "next_open": 84.72000122070312,
-     "implied_gap_pct": 2.1255762069841477,
-     "actual_gap_pct": 3.0406226743894704,
-     "error_pct": -0.9150464674053227,
-     "night_price": 83.58525388730422,
-     "night_candle_utc": "2026-10-18T23:00Z",
-     "implied_gap_night_pct": 1.6604872857352015,
-     "error_night_pct": -1.3801353886542689
-    },
-    {
-     "friday_session": "2026-10-23",
-     "next_session": "2026-10-26",
-     "prev_close": 85.91000366210938,
-     "token_pre_open": 83.0721456250195,
-     "token_candle_utc": "2026-10-26T12:00Z",
-     "next_open": 82.36000061035156,
-     "implied_gap_pct": -3.303291719380419,
-     "actual_gap_pct": -4.132234781085852,
-     "error_pct": 0.8289430617054339,
-     "night_price": 84.59363715755455,
-     "night_candle_utc": "2026-10-25T23:00Z",
-     "implied_gap_night_pct": -1.5322621911788015,
-     "error_night_pct": 2.5999725899070514
-    },
-    {
-     "friday_session": "2026-10-30",
-     "next_session": "2026-11-02",
-     "prev_close": 72.54000091552734,
-     "token_pre_open": 73.02499760818726,
-     "token_candle_utc": "2026-11-02T13:00Z",
-     "next_open": 71.95999908447266,
-     "implied_gap_pct": 0.6685920685673752,
-     "actual_gap_pct": -0.7995613781837441,
-     "error_pct": 1.4681534467511193,
-     "night_price": 73.69401558867824,
-     "night_candle_utc": "2026-11-01T23:00Z",
-     "implied_gap_night_pct": 1.5908666371465152,
-     "error_night_pct": 2.3904280153302593
-    },
-    {
-     "friday_session": "2026-11-06",
-     "next_session": "2026-11-09",
-     "prev_close": 67.87999725341797,
-     "token_pre_open": 66.16450192910426,
-     "token_candle_utc": "2026-11-09T13:00Z",
-     "next_open": 65.9800033569336,
-     "implied_gap_pct": -2.5272471917009764,
-     "actual_gap_pct": -2.7990482813237016,
-     "error_pct": 0.2718010896227252,
-     "night_price": 66.15723092254746,
-     "night_candle_utc": "2026-11-08T23:00Z",
-     "implied_gap_night_pct": -2.5379587515875546,
-     "error_night_pct": 0.2610895297361471
-    },
-    {
-     "friday_session": "2026-11-13",
-     "next_session": "2026-11-16",
-     "prev_close": 62.20000076293945,
-     "token_pre_open": 57.40426226640891,
-     "token_candle_utc": "2026-11-16T13:00Z",
-     "next_open": 57.66999816894531,
-     "implied_gap_pct": -7.710190414319074,
-     "actual_gap_pct": -7.282962280433358,
-     "error_pct": -0.42722813388571534,
-     "night_price": 58.16490407093837,
-     "night_candle_utc": "2026-11-15T23:00Z",
-     "implied_gap_night_pct": -6.487293637471003,
-     "error_night_pct": 0.795668642962355
-    },
-    {
-     "friday_session": "2026-11-20",
-     "next_session": "2026-11-23",
-     "prev_close": 47.5099983215332,
-     "token_pre_open": 53.24753522316381,
-     "token_candle_utc": "2026-11-23T13:00Z",
-     "next_open": 54.720001220703125,
-     "implied_gap_pct": 12.076483065313326,
-     "actual_gap_pct": 15.175759111534415,
-     "error_pct": -3.099276046221089,
-     "night_price": 50.45059660155631,
-     "night_candle_utc": "2026-11-22T23:00Z",
-     "implied_gap_night_pct": 6.189430401832552,
-     "error_night_pct": -8.986328709701862
-    },
-    {
-     "friday_session": "2026-11-27",
-     "next_session": "2026-11-30",
-     "prev_close": 49.290000915527344,
-     "token_pre_open": 48.95768508167854,
-     "token_candle_utc": "2026-11-30T13:00Z",
-     "next_open": 48.34000015258789,
-     "implied_gap_pct": -0.674205371629677,
-     "actual_gap_pct": -1.9273701466704263,
-     "error_pct": 1.2531647750407493,
-     "night_price": 50.127173365061424,
-     "night_candle_utc": "2026-11-29T23:00Z",
-     "implied_gap_night_pct": 1.6984630431815528,
-     "error_night_pct": 3.625833189851979
-    },
-    {
-     "friday_session": "2026-12-04",
-     "next_session": "2026-12-07",
-     "prev_close": 44.70000076293945,
-     "token_pre_open": 44.67014181869964,
-     "token_candle_utc": "2026-12-07T13:00Z",
-     "next_open": 44.61000061035156,
-     "implied_gap_pct": -0.06679853183485518,
-     "actual_gap_pct": -0.2013426198026136,
-     "error_pct": 0.1345440879677584,
-     "night_price": 44.207901141994114,
-     "night_candle_utc": "2026-12-06T23:00Z",
-     "implied_gap_night_pct": -1.1008939877990676,
-     "error_night_pct": -0.899551367996454
-    }
-   ],
-   "stats": {
-    "n": 18,
-    "direction_n": 18,
-    "direction_hit_pct": 88.88888888888889,
-    "mae_pct": 0.7068723476046801,
-    "mae_naive_pct": 3.0375113476640445,
-    "error_reduction_pct": 76.72856932211,
-    "correlation": 0.9833392436349515
-   },
-   "hours_loaded": 2998,
-   "median_abs_error_pct": 0.40331041011238966,
-   "tracking_ok": true
-  },
-  {
    "id": "sp500-xstock",
    "symbol": "SPYX",
    "name": "SP500 xStock",
    "mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
-   "cg_price": 721.41,
-   "market_cap": 81579661,
-   "volume_24h": 5291343,
+   "cg_price": 722,
+   "market_cap": 81825714,
+   "volume_24h": 4225538,
    "ticker": "SPY",
    "pool": {
     "address": "6truu3rZuiB9rKQg4VYC3Dt3QwV7DgwGqXrYUcrvnDDE",
     "name": "SPYx / USDC",
     "dex": "raydium-clmm",
-    "reserve_usd": 1937469.318,
-    "price_usd": 725.8701304642,
-    "volume_24h": 296087.960397435
+    "reserve_usd": 1940938.1254,
+    "price_usd": 731.5851172462,
+    "volume_24h": 318771.39402222
    },
    "mint_account": {
     "program": "spl-token-2022",
@@ -1038,33 +1038,18 @@
     ],
     "permanent_delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
     "pausable": true,
-    "supply": 95230.2630164
+    "supply": 95230.26082375
    },
    "live": {
-    "token_price": 725.8701304642107,
-    "token_candle_utc": "2026-12-08T03:00Z",
-    "reference_close": 721.1400146484375,
-    "reference_session": "2026-12-07",
-    "premium_pct": 0.6559219734990185,
-    "cg_aggregate_price": 721.41,
-    "solana_vs_aggregate_pct": 0.6182518213221355
+    "token_price": 731.5851172461506,
+    "token_candle_utc": "2026-12-09T00:00Z",
+    "reference_close": 724.3599853515625,
+    "reference_session": "2026-12-08",
+    "premium_pct": 0.9974504446268462,
+    "cg_aggregate_price": 722,
+    "solana_vs_aggregate_pct": 1.3275785659556671
    },
    "weekends": [
-    {
-     "friday_session": "2026-07-31",
-     "next_session": "2026-08-03",
-     "prev_close": 747.030029296875,
-     "token_pre_open": 756.1567210854063,
-     "token_candle_utc": "2026-08-03T12:00Z",
-     "next_open": 749.4400024414062,
-     "implied_gap_pct": 1.221730242507335,
-     "actual_gap_pct": 0.32260726477080226,
-     "error_pct": 0.8991229777365328,
-     "night_price": null,
-     "night_candle_utc": null,
-     "implied_gap_night_pct": null,
-     "error_night_pct": null
-    },
     {
      "friday_session": "2026-08-07",
      "next_session": "2026-08-10",
@@ -1337,16 +1322,16 @@
     }
    ],
    "stats": {
-    "n": 19,
-    "direction_n": 15,
-    "direction_hit_pct": 53.333333333333336,
-    "mae_pct": 0.6674591365975152,
-    "mae_naive_pct": 0.602429740528066,
-    "error_reduction_pct": -10.794519542220327,
-    "correlation": 0.9625946000707121
+    "n": 18,
+    "direction_n": 14,
+    "direction_hit_pct": 50,
+    "mae_pct": 0.6545889232009032,
+    "mae_naive_pct": 0.6179754336256917,
+    "error_reduction_pct": -5.924748393378421,
+    "correlation": 0.9641203919792378
    },
    "hours_loaded": 2998,
-   "median_abs_error_pct": 0.7133736034209859,
+   "median_abs_error_pct": 0.5299925466518918,
    "tracking_ok": true
   },
   {
@@ -1354,17 +1339,17 @@
    "symbol": "MSTRX",
    "name": "MicroStrategy xStock",
    "mint": "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ",
-   "cg_price": 63.66,
-   "market_cap": 79422714,
-   "volume_24h": 3945264,
+   "cg_price": 63.98,
+   "market_cap": 80397684,
+   "volume_24h": 2325924,
    "ticker": "MSTR",
    "pool": {
     "address": "2ngTuP7xA581dqX9uJkGRqxmKuehY3k4SDfPebeoRG2J",
     "name": "MSTRx / SOL",
     "dex": "raydium-clmm",
-    "reserve_usd": 745270.6582,
-    "price_usd": 63.8605979639,
-    "volume_24h": 457100.90021113
+    "reserve_usd": 757186.8155,
+    "price_usd": 63.9348545015,
+    "volume_24h": 277434.463747272
    },
    "mint_account": {
     "program": "spl-token-2022",
@@ -1382,33 +1367,18 @@
     ],
     "permanent_delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
     "pausable": true,
-    "supply": 860114.80850013
+    "supply": 891075.27959357
    },
    "live": {
-    "token_price": 63.86059796387302,
-    "token_candle_utc": "2026-12-08T03:00Z",
-    "reference_close": 65.06999969482422,
-    "reference_session": "2026-12-07",
-    "premium_pct": -1.8586164693764395,
-    "cg_aggregate_price": 63.66,
-    "solana_vs_aggregate_pct": 0.315108331605396
+    "token_price": 63.93485450149661,
+    "token_candle_utc": "2026-12-09T00:00Z",
+    "reference_close": 64.4000015258789,
+    "reference_session": "2026-12-08",
+    "premium_pct": -0.7222779710577831,
+    "cg_aggregate_price": 63.98,
+    "solana_vs_aggregate_pct": -0.0705618919975004
    },
    "weekends": [
-    {
-     "friday_session": "2026-07-31",
-     "next_session": "2026-08-03",
-     "prev_close": 93.27999877929688,
-     "token_pre_open": 93.19893602866922,
-     "token_candle_utc": "2026-08-03T12:00Z",
-     "next_open": 92.01000213623047,
-     "implied_gap_pct": -0.08690260687015394,
-     "actual_gap_pct": -1.3614887003496334,
-     "error_pct": 1.2745860934794795,
-     "night_price": 94.39988171670693,
-     "night_candle_utc": "2026-08-02T23:00Z",
-     "implied_gap_night_pct": 1.2005606261420887,
-     "error_night_pct": 2.562049326491722
-    },
     {
      "friday_session": "2026-08-07",
      "next_session": "2026-08-10",
@@ -1681,16 +1651,16 @@
     }
    ],
    "stats": {
-    "n": 19,
-    "direction_n": 18,
-    "direction_hit_pct": 94.44444444444444,
-    "mae_pct": 0.868284644798591,
-    "mae_naive_pct": 3.103394851428977,
-    "error_reduction_pct": 72.02145758543152,
-    "correlation": 0.9812397115434494
+    "n": 18,
+    "direction_n": 17,
+    "direction_hit_pct": 94.11764705882352,
+    "mae_pct": 0.8457123420940972,
+    "mae_naive_pct": 3.20016741537783,
+    "error_reduction_pct": 73.57287190569537,
+    "correlation": 0.981916909344571
    },
    "hours_loaded": 2998,
-   "median_abs_error_pct": 0.6696585702602897,
+   "median_abs_error_pct": 0.5217333821666004,
    "tracking_ok": true
   },
   {
@@ -1698,17 +1668,17 @@
    "symbol": "QQQX",
    "name": "Nasdaq xStock",
    "mint": "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ",
-   "cg_price": 646.37,
-   "market_cap": 78973933,
-   "volume_24h": 1585078,
+   "cg_price": 647.72,
+   "market_cap": 79164689,
+   "volume_24h": 1087824,
    "ticker": "QQQ",
    "pool": {
     "address": "GMjGLWzvK75LPetrgAmdeXnvxc4fUuQPwJxeQqTDU1aG",
     "name": "QQQx / USDC",
     "dex": "raydium-clmm",
-    "reserve_usd": 2307762.3504,
-    "price_usd": 650.0492663858,
-    "volume_24h": 823554.41858317
+    "reserve_usd": 2315954.182,
+    "price_usd": 648.8802717213,
+    "volume_24h": 481847.843408562
    },
    "mint_account": {
     "program": "spl-token-2022",
@@ -1726,16 +1696,16 @@
     ],
     "permanent_delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
     "pausable": true,
-    "supply": 84359.33198134
+    "supply": 84359.30137897
    },
    "live": {
-    "token_price": 650.0492663857889,
-    "token_candle_utc": "2026-12-08T03:00Z",
-    "reference_close": 644.1599731445312,
-    "reference_session": "2026-12-07",
-    "premium_pct": 0.9142594210733712,
-    "cg_aggregate_price": 646.37,
-    "solana_vs_aggregate_pct": 0.56921985639804
+    "token_price": 645.5010972840154,
+    "token_candle_utc": "2026-12-09T00:00Z",
+    "reference_close": 649.72998046875,
+    "reference_session": "2026-12-08",
+    "premium_pct": -0.6508677930613049,
+    "cg_aggregate_price": 647.72,
+    "solana_vs_aggregate_pct": 0.17913168055641027
    },
    "weekends": [
     {
@@ -2027,17 +1997,17 @@
    "symbol": "SPCXX",
    "name": "SpaceX xStock",
    "mint": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
-   "cg_price": 129.57,
-   "market_cap": 74365408,
-   "volume_24h": 5285277,
+   "cg_price": 134.09,
+   "market_cap": 76153572,
+   "volume_24h": 4209325,
    "ticker": "SPCX",
    "pool": {
     "address": "AHNN6JmvaGG6XUoSg7sEr38gRYDB2jTbUvqXVuqaRHpq",
     "name": "SPCXx / USDC",
     "dex": "raydium-clmm",
-    "reserve_usd": 1335487.7919,
-    "price_usd": 129.868745061,
-    "volume_24h": 611645.831841641
+    "reserve_usd": 1379669.9083,
+    "price_usd": 132.8862833279,
+    "volume_24h": 516118.705645961
    },
    "mint_account": {
     "program": "spl-token-2022",
@@ -2055,16 +2025,16 @@
     ],
     "permanent_delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
     "pausable": true,
-    "supply": 559966.13041159
+    "supply": 559966.03243119
    },
    "live": {
-    "token_price": 129.868745060982,
-    "token_candle_utc": "2026-12-08T03:00Z",
-    "reference_close": 128.1999969482422,
-    "reference_session": "2026-12-07",
-    "premium_pct": 1.3016756259468076,
-    "cg_aggregate_price": 129.57,
-    "solana_vs_aggregate_pct": 0.2305665362352327
+    "token_price": 132.88628332787385,
+    "token_candle_utc": "2026-12-09T00:00Z",
+    "reference_close": 135.125,
+    "reference_session": "2026-12-08",
+    "premium_pct": -1.6567745954680024,
+    "cg_aggregate_price": 134.09,
+    "solana_vs_aggregate_pct": -0.8976930957565799
    },
    "weekends": [
     {
@@ -2371,17 +2341,17 @@
    "symbol": "GOOGLX",
    "name": "Alphabet xStock",
    "mint": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
-   "cg_price": 288.33,
-   "market_cap": 65809191,
-   "volume_24h": 4743162,
+   "cg_price": 284.9,
+   "market_cap": 65045581,
+   "volume_24h": 3773120,
    "ticker": "GOOGL",
    "pool": {
     "address": "B8YAwjGYk6qidWzGBXMAxP7nYfG8g74EZ3Y4gFSsobRw",
     "name": "GOOGLx / USDC",
     "dex": "raydium-clmm",
-    "reserve_usd": 1241799.1074,
-    "price_usd": 289.4255230264,
-    "volume_24h": 396575.18291011
+    "reserve_usd": 1228065.7923,
+    "price_usd": 285.9869090639,
+    "volume_24h": 276339.752844792
    },
    "mint_account": {
     "program": "spl-token-2022",
@@ -2399,16 +2369,16 @@
     ],
     "permanent_delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
     "pausable": true,
-    "supply": 160402.06446631
+    "supply": 160402.04353575
    },
    "live": {
-    "token_price": 289.4255230264318,
-    "token_candle_utc": "2026-12-08T02:00Z",
-    "reference_close": 287.75,
-    "reference_session": "2026-12-07",
-    "premium_pct": 0.5822842837295505,
-    "cg_aggregate_price": 288.33,
-    "solana_vs_aggregate_pct": 0.3799545751049349
+    "token_price": 285.9869090639479,
+    "token_candle_utc": "2026-12-09T00:00Z",
+    "reference_close": 284.54998779296875,
+    "reference_session": "2026-12-08",
+    "premium_pct": 0.5049802609812915,
+    "cg_aggregate_price": 284.9,
+    "solana_vs_aggregate_pct": 0.3815054629343617
    },
    "weekends": [
     {
@@ -2715,17 +2685,17 @@
    "symbol": "TSLAX",
    "name": "Tesla xStock",
    "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
-   "cg_price": 367.9,
-   "market_cap": 59360396,
-   "volume_24h": 15015006,
+   "cg_price": 361.24,
+   "market_cap": 58399828,
+   "volume_24h": 7105626,
    "ticker": "TSLA",
    "pool": {
     "address": "8aDaBQkTrS6HVMjyc6EZebgdiaXhLYGriDWKWWp1NpFF",
     "name": "TSLAx / USDC",
     "dex": "raydium-clmm",
-    "reserve_usd": 1915392.093,
-    "price_usd": 369.0377953696,
-    "volume_24h": 4979756.07876189
+    "reserve_usd": 1897604.9453,
+    "price_usd": 361.2515018366,
+    "volume_24h": 1959000.68619993
    },
    "mint_account": {
     "program": "spl-token-2022",
@@ -2743,16 +2713,16 @@
     ],
     "permanent_delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
     "pausable": true,
-    "supply": 229632.64654401
+    "supply": 229632.64398845
    },
    "live": {
-    "token_price": 369.03779536961093,
-    "token_candle_utc": "2026-12-08T03:00Z",
-    "reference_close": 368.1199951171875,
-    "reference_session": "2026-12-07",
-    "premium_pct": 0.24932094550615957,
-    "cg_aggregate_price": 367.9,
-    "solana_vs_aggregate_pct": 0.309267564446869
+    "token_price": 361.25549266772214,
+    "token_candle_utc": "2026-12-09T00:00Z",
+    "reference_close": 364.70001220703125,
+    "reference_session": "2026-12-08",
+    "premium_pct": -0.9444802369114602,
+    "cg_aggregate_price": 361.24,
+    "solana_vs_aggregate_pct": 0.0031839875429096054
    },
    "weekends": [
     {
@@ -3044,17 +3014,17 @@
    "symbol": "INTCX",
    "name": "Intel xStock",
    "mint": "XshPgPdXFRWB8tP1j82rebb2Q9rPgGX37RuqzohmArM",
-   "cg_price": 56.24,
-   "market_cap": 24935137,
-   "volume_24h": 171053,
+   "cg_price": 55.04,
+   "market_cap": 24342561,
+   "volume_24h": 89580,
    "ticker": "INTC",
    "pool": {
     "address": "2ZWHRV1XND2kEUiSizsWHTV8ZHoNxe9afCNLg5Xb6aJV",
     "name": "INTCx / USDC",
     "dex": "raydium-clmm",
-    "reserve_usd": 100639.7128,
-    "price_usd": 56.4064194744,
-    "volume_24h": 75465.5018285994
+    "reserve_usd": 100674.2084,
+    "price_usd": 54.9937879634,
+    "volume_24h": 47810.4556044689
    },
    "mint_account": {
     "program": "spl-token-2022",
@@ -3072,16 +3042,16 @@
     ],
     "permanent_delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
     "pausable": true,
-    "supply": 416351.10074646
+    "supply": 416351.10047893
    },
    "live": {
-    "token_price": 56.40641947437012,
-    "token_candle_utc": "2026-12-08T03:00Z",
-    "reference_close": 55.63999938964844,
-    "reference_session": "2026-12-07",
-    "premium_pct": 1.377462424746656,
-    "cg_aggregate_price": 56.24,
-    "solana_vs_aggregate_pct": 0.2959094495021297
+    "token_price": 55.00376608678423,
+    "token_candle_utc": "2026-12-09T00:00Z",
+    "reference_close": 55.349998474121094,
+    "reference_session": "2026-12-08",
+    "premium_pct": -0.6255327856941939,
+    "cg_aggregate_price": 55.04,
+    "solana_vs_aggregate_pct": -0.08396082231103552
    },
    "weekends": [
     {
@@ -3259,7 +3229,7 @@
     "error_reduction_pct": 82.15042432781974,
     "correlation": 0.9845608083072117
    },
-   "hours_loaded": 1628,
+   "hours_loaded": 1648,
    "median_abs_error_pct": 0.1994556453784213,
    "tracking_ok": true
   },
@@ -3268,17 +3238,17 @@
    "symbol": "AAPLX",
    "name": "Apple xStock",
    "mint": "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp",
-   "cg_price": 349,
-   "market_cap": 12758482,
-   "volume_24h": 5505415,
+   "cg_price": 353.98,
+   "market_cap": 12720962,
+   "volume_24h": 3526666,
    "ticker": "AAPL",
    "pool": {
     "address": "CKwJZwm7oj3nu4653N1EpDrqXbXAYXoPFiPeEnLouF8y",
     "name": "AAPLx / USDC",
     "dex": "raydium-clmm",
-    "reserve_usd": 298455.0918,
-    "price_usd": 350.8639291338,
-    "volume_24h": 114076.44220909
+    "reserve_usd": 295315.474,
+    "price_usd": 353.4192117639,
+    "volume_24h": 100267.468721601
    },
    "mint_account": {
     "program": "spl-token-2022",
@@ -3296,16 +3266,16 @@
     ],
     "permanent_delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
     "pausable": true,
-    "supply": 153760.17257354
+    "supply": 153760.15786525
    },
    "live": {
-    "token_price": 350.86392913376176,
-    "token_candle_utc": "2026-12-08T00:00Z",
-    "reference_close": 349.4599914550781,
-    "reference_session": "2026-12-07",
-    "premium_pct": 0.40174489584285933,
-    "cg_aggregate_price": 349,
-    "solana_vs_aggregate_pct": 0.5340771157020141
+    "token_price": 353.419211763892,
+    "token_candle_utc": "2026-12-09T00:00Z",
+    "reference_close": 354.04998779296875,
+    "reference_session": "2026-12-08",
+    "premium_pct": -0.17816016122716993,
+    "cg_aggregate_price": 353.98,
+    "solana_vs_aggregate_pct": -0.1584237064523375
    },
    "weekends": [
     {
@@ -3612,17 +3582,17 @@
    "symbol": "COINX",
    "name": "Coinbase xStock",
    "mint": "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu",
-   "cg_price": 97.1,
-   "market_cap": 10771338,
-   "volume_24h": 13322854,
+   "cg_price": 98.14,
+   "market_cap": 10987110,
+   "volume_24h": 11687081,
    "ticker": "COIN",
    "pool": {
     "address": "w7SGmPeXoMCsjvXqgsAmUn56uypyDsjAtsxeVkaiqxa",
     "name": "COINx / USDC",
     "dex": "raydium-clmm",
-    "reserve_usd": 787473.9267,
-    "price_usd": 96.8990455907,
-    "volume_24h": 42208.1493807429
+    "reserve_usd": 795926.7024,
+    "price_usd": 98.0081945723,
+    "volume_24h": 105297.789732884
    },
    "mint_account": {
     "program": "spl-token-2022",
@@ -3640,16 +3610,16 @@
     ],
     "permanent_delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
     "pausable": true,
-    "supply": 191003.77121073
+    "supply": 191003.77098806
    },
    "live": {
-    "token_price": 96.89904559065135,
-    "token_candle_utc": "2026-12-08T03:00Z",
-    "reference_close": 98.55000305175781,
-    "reference_session": "2026-12-07",
-    "premium_pct": -1.6752485134266193,
-    "cg_aggregate_price": 97.1,
-    "solana_vs_aggregate_pct": -0.2069561372811446
+    "token_price": 98.00819457227247,
+    "token_candle_utc": "2026-12-08T23:00Z",
+    "reference_close": 98.66999816894531,
+    "reference_session": "2026-12-08",
+    "premium_pct": -0.6707242413643177,
+    "cg_aggregate_price": 98.14,
+    "solana_vs_aggregate_pct": -0.13430347228449158
    },
    "weekends": [
     {
@@ -3662,10 +3632,10 @@
      "implied_gap_pct": 1.7780896403099655,
      "actual_gap_pct": 1.1807391617145058,
      "error_pct": 0.5973504785954598,
-     "night_price": 147.35094494406175,
-     "night_candle_utc": "2026-06-28T23:00Z",
-     "implied_gap_night_pct": -1.1465534969301139,
-     "error_night_pct": -2.3272926586446196
+     "night_price": null,
+     "night_candle_utc": null,
+     "implied_gap_night_pct": null,
+     "error_night_pct": null
     },
     {
      "friday_session": "2026-07-02",
@@ -4007,7 +3977,7 @@
     "error_reduction_pct": 64.73532413335454,
     "correlation": 0.9631541221986034
    },
-   "hours_loaded": 2779,
+   "hours_loaded": 2786,
    "median_abs_error_pct": 0.6751936428601946,
    "tracking_ok": true
   },
@@ -4016,17 +3986,17 @@
    "symbol": "AMZNX",
    "name": "Amazon xStock",
    "mint": "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg",
-   "cg_price": 255.43,
-   "market_cap": 9882973,
-   "volume_24h": 3001727,
+   "cg_price": 259.07,
+   "market_cap": 10009161,
+   "volume_24h": 2192924,
    "ticker": "AMZN",
    "pool": {
     "address": "6m5aXAve4uh6Kt4ytKyCLWNMjd8PYP5vujwNCtycrUiD",
     "name": "AMZNx / USDC",
     "dex": "raydium-clmm",
-    "reserve_usd": 406167.0627,
-    "price_usd": 255.0028816764,
-    "volume_24h": 123210.863124028
+    "reserve_usd": 413930.7436,
+    "price_usd": 258.9013031946,
+    "volume_24h": 129100.209677804
    },
    "mint_account": {
     "program": "spl-token-2022",
@@ -4044,16 +4014,16 @@
     ],
     "permanent_delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
     "pausable": true,
-    "supply": 172293.78011962
+    "supply": 172293.77228058
    },
    "live": {
-    "token_price": 255.00288167643527,
-    "token_candle_utc": "2026-12-08T03:00Z",
-    "reference_close": 255.25999450683594,
-    "reference_session": "2026-12-07",
-    "premium_pct": -0.10072586223212054,
-    "cg_aggregate_price": 255.43,
-    "solana_vs_aggregate_pct": -0.16721541071917922
+    "token_price": 258.9013031946402,
+    "token_candle_utc": "2026-12-09T00:00Z",
+    "reference_close": 259.42999267578125,
+    "reference_session": "2026-12-08",
+    "premium_pct": -0.20378888180511145,
+    "cg_aggregate_price": 259.07,
+    "solana_vs_aggregate_pct": -0.06511630269809832
    },
    "weekends": [
     {
@@ -4375,17 +4345,17 @@
    "symbol": "GLDX",
    "name": "Gold xStock",
    "mint": "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re",
-   "cg_price": 346.43,
-   "market_cap": 9852664,
-   "volume_24h": 1659442,
+   "cg_price": 344.92,
+   "market_cap": 9692284,
+   "volume_24h": 1099401,
    "ticker": "GLD",
    "pool": {
     "address": "78ReVNMLGRWmjtf2HmBoHUe2pRcsctXTTbxJnbhchyze",
     "name": "GLDx / USDC",
     "dex": "raydium-clmm",
-    "reserve_usd": 619893.0819,
-    "price_usd": 345.8586664701,
-    "volume_24h": 462195.935783443
+    "reserve_usd": 614636.0144,
+    "price_usd": 344.1677733064,
+    "volume_24h": 233999.81608282
    },
    "mint_account": {
     "program": "spl-token-2022",
@@ -4403,16 +4373,16 @@
     ],
     "permanent_delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
     "pausable": true,
-    "supply": 116264.98080048
+    "supply": 116264.97890973
    },
    "live": {
-    "token_price": 345.85866647009266,
-    "token_candle_utc": "2026-12-08T03:00Z",
-    "reference_close": 346.3800048828125,
-    "reference_session": "2026-12-07",
-    "premium_pct": -0.15051053911042667,
-    "cg_aggregate_price": 346.43,
-    "solana_vs_aggregate_pct": -0.16492033885634472
+    "token_price": 344.1677733064322,
+    "token_candle_utc": "2026-12-09T00:00Z",
+    "reference_close": 344.6099853515625,
+    "reference_session": "2026-12-08",
+    "premium_pct": -0.12832247001757224,
+    "cg_aggregate_price": 344.92,
+    "solana_vs_aggregate_pct": -0.2180872937492695
    },
    "weekends": [
     {
@@ -4704,17 +4674,17 @@
    "symbol": "METAX",
    "name": "Meta xStock",
    "mint": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu",
-   "cg_price": 654.7,
-   "market_cap": 9235314,
-   "volume_24h": 2909967,
+   "cg_price": 657.7,
+   "market_cap": 9139523,
+   "volume_24h": 1305403,
    "ticker": "META",
    "pool": {
     "address": "3L7KbPVaAQA4UTecaGQYsm6UCq5F3sZM9zAYkxqYt63j",
     "name": "METAx / USDC",
     "dex": "raydium-clmm",
-    "reserve_usd": 888423.9283,
-    "price_usd": 656.5425934393,
-    "volume_24h": 612641.993777
+    "reserve_usd": 897165.6709,
+    "price_usd": 657.8044708402,
+    "volume_24h": 324865.109160367
    },
    "mint_account": {
     "program": "spl-token-2022",
@@ -4732,33 +4702,18 @@
     ],
     "permanent_delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
     "pausable": true,
-    "supply": 72376.10106431
+    "supply": 72376.09444988
    },
    "live": {
-    "token_price": 656.5425934393309,
-    "token_candle_utc": "2026-12-08T03:00Z",
-    "reference_close": 650.5999755859375,
-    "reference_session": "2026-12-07",
-    "premium_pct": 0.9134057910225701,
-    "cg_aggregate_price": 654.7,
-    "solana_vs_aggregate_pct": 0.28144087968535736
+    "token_price": 657.8044708402127,
+    "token_candle_utc": "2026-12-09T00:00Z",
+    "reference_close": 660.6199951171875,
+    "reference_session": "2026-12-08",
+    "premium_pct": -0.4261942263003027,
+    "cg_aggregate_price": 657.7,
+    "solana_vs_aggregate_pct": 0.01588426945415833
    },
    "weekends": [
-    {
-     "friday_session": "2026-07-17",
-     "next_session": "2026-07-20",
-     "prev_close": 646.010009765625,
-     "token_pre_open": 646.95138688094,
-     "token_candle_utc": "2026-07-20T12:00Z",
-     "next_open": 646.7000122070312,
-     "implied_gap_pct": 0.14572175370108909,
-     "actual_gap_pct": 0.10680986841931084,
-     "error_pct": 0.03891188528177825,
-     "night_price": null,
-     "night_candle_utc": null,
-     "implied_gap_night_pct": null,
-     "error_night_pct": null
-    },
     {
      "friday_session": "2026-07-24",
      "next_session": "2026-07-27",
@@ -5061,13 +5016,13 @@
     }
    ],
    "stats": {
-    "n": 21,
-    "direction_n": 15,
-    "direction_hit_pct": 86.66666666666667,
-    "mae_pct": 0.4798073782793072,
-    "mae_naive_pct": 1.0664797905920964,
-    "error_reduction_pct": 55.0101762347579,
-    "correlation": 0.9307514527005352
+    "n": 20,
+    "direction_n": 14,
+    "direction_hit_pct": 85.71428571428571,
+    "mae_pct": 0.5018521529291837,
+    "mae_naive_pct": 1.1144632867007356,
+    "error_reduction_pct": 54.969162383547854,
+    "correlation": 0.9299855716660815
    },
    "hours_loaded": 2998,
    "median_abs_error_pct": 0.36966435522900465,
@@ -5078,17 +5033,17 @@
    "symbol": "HOODX",
    "name": "Robinhood xStock",
    "mint": "XsvNBAYkrDRNhA7wPHQfX3ZUXZyZLdnCQDfHZ56bzpg",
-   "cg_price": 68.7,
-   "market_cap": 7752193,
-   "volume_24h": 7480164,
+   "cg_price": 68.9,
+   "market_cap": 7759260,
+   "volume_24h": 10032529,
    "ticker": "HOOD",
    "pool": {
     "address": "DXWbip5LducMAbDSSpLYz9Xik3253EPeAYQufQtx7LXs",
     "name": "HOODx / USDC",
     "dex": "raydium-clmm",
-    "reserve_usd": 884391.599,
-    "price_usd": 68.955580151,
-    "volume_24h": 138041.245099266
+    "reserve_usd": 869094.8557,
+    "price_usd": 68.8963047309,
+    "volume_24h": 103143.681255068
    },
    "mint_account": {
     "program": "spl-token-2022",
@@ -5106,16 +5061,16 @@
     ],
     "permanent_delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
     "pausable": true,
-    "supply": 597387.67623552
+    "supply": 597387.67622519
    },
    "live": {
-    "token_price": 68.95558015095966,
-    "token_candle_utc": "2026-12-08T02:00Z",
-    "reference_close": 69.08999633789062,
-    "reference_session": "2026-12-07",
-    "premium_pct": -0.1945523144531558,
-    "cg_aggregate_price": 68.7,
-    "solana_vs_aggregate_pct": 0.3720235094614388
+    "token_price": 68.89630473092969,
+    "token_candle_utc": "2026-12-08T19:00Z",
+    "reference_close": 69.37999725341797,
+    "reference_session": "2026-12-08",
+    "premium_pct": -0.6971642283604362,
+    "cg_aggregate_price": 68.9,
+    "solana_vs_aggregate_pct": -0.0053632352685184514
    },
    "weekends": [
     {
@@ -5488,7 +5443,7 @@
     "error_reduction_pct": 40.303187893977274,
     "correlation": 0.9065687368603318
    },
-   "hours_loaded": 2502,
+   "hours_loaded": 2506,
    "median_abs_error_pct": 0.8976953900597273,
    "tracking_ok": true
   },
@@ -5497,17 +5452,17 @@
    "symbol": "MSFTX",
    "name": "Microsoft xStock",
    "mint": "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX",
-   "cg_price": 459.3,
-   "market_cap": 7107996,
-   "volume_24h": 280937,
+   "cg_price": 472.29,
+   "market_cap": 7184722,
+   "volume_24h": 499342,
    "ticker": "MSFT",
    "pool": {
     "address": "D6bRhQUcR9B7bPbbqgxpE17MjyUjBtr8hHQCcJoHrrv1",
     "name": "MSFTx / USDC",
     "dex": "raydium-clmm",
-    "reserve_usd": 334225.2935,
-    "price_usd": 461.2698521498,
-    "volume_24h": 135385.593029306
+    "reserve_usd": 342007.8068,
+    "price_usd": 474.5697796906,
+    "volume_24h": 244213.725425334
    },
    "mint_account": {
     "program": "spl-token-2022",
@@ -5525,16 +5480,16 @@
     ],
     "permanent_delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
     "pausable": true,
-    "supply": 104968.24966727
+    "supply": 104968.2418253
    },
    "live": {
-    "token_price": 461.2698521498277,
-    "token_candle_utc": "2026-12-08T03:00Z",
-    "reference_close": 458.57000732421875,
-    "reference_session": "2026-12-07",
-    "premium_pct": 0.5887530327948642,
-    "cg_aggregate_price": 459.3,
-    "solana_vs_aggregate_pct": 0.42888137378618296
+    "token_price": 472.1980369355029,
+    "token_candle_utc": "2026-12-09T00:00Z",
+    "reference_close": 476.8800048828125,
+    "reference_session": "2026-12-08",
+    "premium_pct": -0.9817916245954073,
+    "cg_aggregate_price": 472.29,
+    "solana_vs_aggregate_pct": 0.48270759291959564
    },
    "weekends": [
     {
@@ -5742,27 +5697,27 @@
     "error_reduction_pct": 43.689507498843504,
     "correlation": 0.9627896225358114
    },
-   "hours_loaded": 2110,
+   "hours_loaded": 2131,
    "median_abs_error_pct": 0.54441449379945,
    "tracking_ok": true
   }
  ],
  "overall": {
-  "n": 297,
-  "direction_n": 271,
-  "direction_hit_pct": 86.34686346863468,
-  "mae_pct": 0.6724653358465069,
-  "mae_naive_pct": 1.8207392462561698,
-  "error_reduction_pct": 63.0663568531716,
-  "correlation": 0.9602742165814374
+  "n": 294,
+  "direction_n": 268,
+  "direction_hit_pct": 86.19402985074626,
+  "mae_pct": 0.6718013054078734,
+  "mae_naive_pct": 1.8332267017161314,
+  "error_reduction_pct": 63.35416101134776,
+  "correlation": 0.9605329343801626
  },
  "overall_night": {
-  "n": 295,
-  "direction_n": 269,
-  "direction_hit_pct": 64.68401486988847,
-  "mae_pct": 1.5858690152118442,
-  "mae_naive_pct": 1.8316275898470926,
-  "error_reduction_pct": 13.417496875320856,
-  "correlation": 0.6597928010520312
+  "n": 293,
+  "direction_n": 267,
+  "direction_hit_pct": 65.1685393258427,
+  "mae_pct": 1.580006885673576,
+  "mae_naive_pct": 1.8354536216478774,
+  "error_reduction_pct": 13.917362605161344,
+  "correlation": 0.6627478793128206
  }
 }
